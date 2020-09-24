@@ -14,5 +14,6 @@ A quick Google for `github CDE "Code, Data, and Environment"` found a few forks 
 ***Edited to add***: Huh, well I'll be ... it looks like `cde` is actually [included in quite recent Ubuntu distributions](https://packages.ubuntu.com/focal/cde). And the Ubuntu maintainers put up Philip Guo's homepage in the package description, which probably led to constant emails etc. since he stopped working on it *seven years ago*. Pretty shitty behaviour on the Ubuntu maintainers' part, and I now quite understand the terse notices on Guo's homepage saying that he won't provide copies of old code, documents etc if they're not currently on his academic webpage. Just because you release a tool does not obligate you to support it forever. \
 &nbsp; I found out about the Ubuntu version due to a [Medium article by John Samuel](https://medium.com/swlh/self-contained-repositories-58e0d3c7e435) -- I had no idea `cde` had made it into any distros as a standard package.
 
+<br/>
 
-
+***Further edit***: The [Debian](https://tracker.debian.org/pkg/cde) version of the package.
